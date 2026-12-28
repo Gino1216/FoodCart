@@ -15,7 +15,7 @@
     <string name="sign_up_with_facebook">COUNTINUE WITH FACEBOOK</string>
     <string name="sign_up_with_google">COUNTINUE WITH GOOGLE</string>
     <!--    -->
-    <string name="app_name">Food Shopping App</string>
+    <string name="app_name">FoodCart</string>
     <string name="don_t_have_an_account_sign_up_now">Don\'t have an account? Sign up now</string>
     <string name="email">Email</string>
     <string name="or">OR</string>
@@ -142,7 +142,7 @@
     <string name="_0">0</string>
 
     <!--    Notification channel-->
-    <string name="channel_name">Food Shopping App Notification</string>
+    <string name="channel_name">FoodCart Notification</string>
     <string name="channel_description">Use for notify order status and more…</string>
     <string name="CHANNEL_ID">notification.channel.id</string>
     <string name="mark_as_read">Mark as read</string>
